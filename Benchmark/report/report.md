@@ -6,7 +6,7 @@
 
 Репозиторий: https://github.com/skorpions025-crypto/cpp-labs
 
-Коммит с кодом: https://github.com/WwShaDoWwW/aip/commit/4a0f0cf
+Коммит с кодом: https://github.com/skorpions025-crypto/cpp-labs/commit/bbd98b74e7471704c8c575d799506115786d21f5
 
 ## Компьютер
 
